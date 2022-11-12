@@ -8,3 +8,4 @@ Welcome to the automatizacion-semana5-kraken wiki!
 # Desventajas
 - Es complicado elegir el selector correcto.
 - Para validar el assert en el then, se requiere de bastante tiempo de espera mientras la prueba se ejecuta, haciendo que se tarde el cierre de un test.
+- La libreria esta acoplada a los selectores css de los elementos html.
