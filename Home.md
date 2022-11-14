@@ -4,6 +4,8 @@
 * Se pueden realizar pruebas de rendimiento si fuese el caso por la simultaneidad de escenarios.
 * El proceso de la ejecución de las pruebas es bastante rápida. 
 * Detecta los elementos de HTML con eficacia.
+* Control de diferentes usuarios.
+* Funciona tanto para móviles como para web
 
 # Desventajas
 
